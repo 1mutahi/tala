@@ -3,7 +3,7 @@ const path = require('path');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
-const CHANNEL_ID = process.env.BLUEPAY_CHANNEL_ID || 'BP47840';
+const CHANNEL_ID = process.env.BLUEPAY_CHANNEL_ID || 'BP91531';
 const API_SECRET = process.env.BLUEPAY_API_SECRET;
 
 app.use(express.json());

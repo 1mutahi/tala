@@ -28,7 +28,7 @@ if ($amount < 1 || $amount > 250000 || !preg_match('/^254[17]\d{8}$/', $phone)) 
     exit;
 }
 
-$channelId = 'BP47840';
+$channelId = 'BP91531';
 $apiSecret = 'bp_sk_6d8f90cbe42aa16d9b31138ed2bee8132d499f54f15bd71a'; // Replace with your BluePay API secret ending in 5bd71a
 
 $payload = json_encode([
