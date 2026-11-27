@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#20b5bd">
+<title>TALA LOAN Credit | Loan application</title>
+<style>
+:root{--teal:#20b5bd;--teal-dark:#118b92;--orange:#f18a43;--green:#203b2b;--ink:#24312b;--muted:#66736d;--cream:#f7f8f3;--line:#e5e9e3;--white:#fff;--shadow:0 18px 50px rgba(23,68,64,.12)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.nav{max-width:1120px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:10px;font-weight:850;letter-spacing:-.04em;font-size:1.25rem;color:var(--green)}.brand-mark{width:36px;height:36px;border-radius:12px;background:var(--teal);display:grid;place-items:center;color:white;font-weight:900}.nav small{color:var(--muted)}
+main{max-width:1120px;margin:34px auto;padding:0 22px 70px}.hero{background:linear-gradient(115deg,#e5f8f6 0%,#f4fbf6 55%,#fff0e3 100%);border-radius:28px;padding:42px;display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center;overflow:hidden}.eyebrow{color:var(--teal-dark);font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.13em}.hero h1{font-size:clamp(2.3rem,5vw,4.2rem);line-height:1.03;letter-spacing:-.055em;color:var(--green);margin:12px 0}.hero h1 span{color:var(--orange)}.hero p{max-width:540px;color:#52645b}.hero-art{min-height:230px;display:grid;place-items:center;position:relative}.phone{width:170px;height:270px;background:#fff;border:8px solid #26332f;border-radius:28px;box-shadow:0 20px 30px #26433b35;transform:rotate(7deg);padding:18px 12px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}.phone .screen-logo{font-size:1rem;font-weight:900;color:var(--teal-dark)}.phone .check{width:64px;height:64px;border-radius:50%;background:#e5f8f6;color:var(--teal-dark);display:grid;place-items:center;font-size:2rem;margin:22px}.phone strong{color:var(--green);font-size:1.1rem}.coin{position:absolute;width:95px;height:95px;border-radius:50%;background:var(--orange);opacity:.95;right:6%;top:12%;z-index:0}.coin:after{content:"KSh";color:white;font-weight:900;position:absolute;inset:0;display:grid;place-items:center;font-size:1.2rem}.phone{z-index:1}
+.highlights{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:20px 0 32px}.highlight{background:white;border:1px solid var(--line);border-radius:17px;padding:16px}.highlight b{display:block;color:var(--green)}.highlight span{font-size:.88rem;color:var(--muted)}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:22px;align-items:start}.panel,.side-card{background:white;border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow)}.panel{padding:28px}.side-card{padding:22px;position:sticky;top:90px}.panel h2{margin:0;color:var(--green);font-size:1.5rem;letter-spacing:-.03em}.sub{color:var(--muted);margin:5px 0 22px}.progress{display:flex;gap:7px;margin:18px 0 24px}.progress i{height:5px;flex:1;background:#e8eeea;border-radius:10px}.progress i.active{background:var(--teal)}
+.step{display:none}.step.active{display:block}.field-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.field{margin-bottom:16px}.field.full{grid-column:1/-1}label{display:block;font-size:.9rem;font-weight:700;margin-bottom:7px;color:#34443b}input,select,textarea{width:100%;padding:13px 14px;border:1px solid #d9e1db;border-radius:12px;background:#fff;color:var(--ink);font:inherit;outline:none}input:focus,select:focus,textarea:focus{border-color:var(--teal);box-shadow:0 0 0 3px #20b5bd20}input[type=range]{padding:0;accent-color:var(--teal)}.hint{font-size:.8rem;color:var(--muted);margin-top:5px}.amount-line{display:flex;justify-content:space-between;align-items:center;gap:12px}.amount-big{font-size:1.7rem;font-weight:850;color:var(--teal-dark)}.choice-row{display:flex;flex-wrap:wrap;gap:10px}.choice{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:.9rem}.choice input{width:auto;accent-color:var(--teal)}.actions{display:flex;justify-content:space-between;gap:12px;margin-top:22px}.btn{border:0;border-radius:999px;padding:13px 22px;font:inherit;font-weight:800;cursor:pointer}.primary{background:var(--orange);color:white;box-shadow:0 8px 18px #f18a4333}.secondary{background:#edf4f1;color:var(--green)}.btn:disabled{opacity:.45;cursor:not-allowed}.summary-row{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:.92rem}.summary-row strong{color:var(--green)}.disclaimer{font-size:.8rem;color:var(--muted);background:#f7faf7;padding:13px;border-radius:12px;margin-top:18px}.consent{display:flex;gap:10px;align-items:flex-start;font-size:.88rem;color:var(--muted)}.consent input{width:auto;margin-top:5px;accent-color:var(--teal)}.notice{display:none;margin-top:16px;padding:14px;border-radius:12px;background:#e9f8f0;color:#20583b}.notice.show{display:block}.footer{max-width:1120px;margin:0 auto;padding:0 22px 36px;color:var(--muted);font-size:.82rem}.footer a{color:var(--teal-dark)}.tag{display:inline-block;background:#e6f8f6;color:var(--teal-dark);border-radius:99px;padding:5px 10px;font-size:.75rem;font-weight:800}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:30px}.hero-art{min-height:220px}.layout{grid-template-columns:1fr}.side-card{position:static;order:-1}.highlights{grid-template-columns:1fr}.nav small{display:none}}
+@media(max-width:520px){main{margin:18px auto;padding:0 14px 45px}.hero{border-radius:20px;padding:25px 20px}.panel{padding:20px}.field-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.actions .btn{padding:12px 17px}.amount-big{font-size:1.35rem}}
+</style>
+</head>
+<body>
+<header><div class="nav"><div class="brand"><span class="brand-mark">T</span>TALA FESTIVE LOAN</div><small>Tala loan application </small></div></header>
+<main>
+<section class="hero">
+ <div><span class="eyebrow">Simple • Clear • Secure</span><h1>Move forward with a loan that <span>fits your plans.</span></h1><p>Explore a sample loan application for KSh 10,000–500,000. Review the estimated repayment details before deciding whether to proceed.</p><span class="tag">KENYA • KSH</span></div>
+ <div class="hero-art"><div class="coin"></div><div class="phone"><div class="screen-logo">TALA FESTIVE LOAN</div><div class="check">✓</div><strong>Plan with confidence</strong><small style="color:#66736d;margin-top:8px">Your finances, your decision</small></div></div>
+</section>
+<section class="highlights"><div class="highlight"><b>Choose your amount</b><span>From KSh 10,000 to KSh 500,000</span></div><div class="highlight"><b>See an estimate</b><span>Illustrative figures before applying</span></div><div class="highlight"><b>Review first</b><span>Make sure you submit correct details</span></div></section>
+<div class="layout">
+<section class="panel">
+ <h2>Loan application</h2><p class="sub">Complete the steps below. Fields marked * are required.</p>
+ <div class="progress" aria-label="Application progress"><i class="active"></i><i></i><i></i></div>
+ <form id="loanForm">
+  <div class="step active" data-step="0">
+   <h3>1. Loan details</h3>
+   <div class="field">
+    <div class="amount-line"><label for="amount">How much would you like to borrow? *</label><span class="amount-big" id="amountLabel">KSh 30,000</span></div>
+    <input id="amount" name="amount" type="range" min="10000" max="500000" step="5000" value="30000">
+    <div class="amount-line hint"><span>KSh 10,000</span><span>KSh 500,000</span></div>
+   </div>
+   <div class="field-grid">
+    <div class="field"><label for="purpose">Loan purpose *</label><select id="purpose" required><option value="">Choose purpose</option><option>Business</option><option>Education</option><option>Medical</option><option>Household expenses</option><option>Emergency</option><option>Other</option></select></div>
+    <div class="field"><label for="term">Preferred repayment period *</label><select id="term" required><option value="">Choose period</option><option value="3">3 months</option><option value="6">6 months</option><option value="9">9 months</option><option value="12">12 months</option></select></div>
+   </div>
+   <p class="hint">The estimate uses an illustrative 10% annual simple interest rate.</p>
+  </div>
+  <div class="step" data-step="1">
+   <h3>2. Contact information</h3>
+   <div class="field-grid">
+    <div class="field"><label for="fullName">Full name *</label><input id="fullName" autocomplete="name" required maxlength="100" placeholder="As shown on your ID"></div>
+    <div class="field"><label for="phone">Mobile number *</label><input id="phone" inputmode="tel" autocomplete="tel" required placeholder="07XX XXX XXX" pattern="(\\+?254|0)?7[0-9]{8}"></div>
+    <div class="field"><label for="email">Email address (optional)</label><input id="email" type="email" autocomplete="email" placeholder="you@example.com"></div>
+    <div class="field"><label for="county">County *</label><select id="county" required>
+     <option value="">Select county</option>
+     <option>Baringo</option><option>Bomet</option><option>Bungoma</option><option>Busia</option><option>Elgeyo-Marakwet</option><option>Embu</option><option>Garissa</option><option>Homa Bay</option><option>Isiolo</option><option>Kajiado</option><option>Kakamega</option><option>Kericho</option><option>Kiambu</option><option>Kilifi</option><option>Kirinyaga</option><option>Kisii</option><option>Kisumu</option><option>Kitui</option><option>Kwale</option><option>Laikipia</option><option>Lamu</option><option>Machakos</option><option>Makueni</option><option>Mandera</option><option>Marsabit</option><option>Meru</option><option>Migori</option><option>Mombasa</option><option>Murang'a</option><option>Nairobi</option><option>Nakuru</option><option>Nandi</option><option>Narok</option><option>Nyamira</option><option>Nyandarua</option><option>Nyeri</option><option>Samburu</option><option>Siaya</option><option>Taita-Taveta</option><option>Tana River</option><option>Tharaka-Nithi</option><option>Trans Nzoia</option><option>Turkana</option><option>Uasin Gishu</option><option>Vihiga</option><option>Wajir</option><option>West Pokot</option>
+    </select></div>
+    <div class="field full"><label for="mpesa">M-Pesa number for disbursement *</label><input id="mpesa" inputmode="tel" required placeholder="07XX XXX XXX" pattern="(\\+?254|0)?7[0-9]{8}"><div class="hint">Enter a number you control. No M-Pesa PIN or OTP is ever required on this website.</div></div>
+   </div>
+  </div>
+  <div class="step" data-step="2">
+   <h3>3. About your income</h3>
+   <div class="field-grid">
+    <div class="field"><label for="work">Employment / income type *</label><select id="work" required><option value="">Choose one</option><option>Employed</option><option>Self-employed / business</option><option>Casual / contract work</option><option>Other regular income</option></select></div>
+    <div class="field"><label for="income">Approximate monthly income *</label><select id="income" required><option value="">Choose range</option><option>Below KSh 10,000</option><option>KSh 10,000–25,000</option><option>KSh 25,001–50,000</option><option>KSh 50,001–100,000</option><option>Above KSh 100,000</option></select></div>
+    <div class="field full"><label for="notes">Additional information (optional)</label><textarea id="notes" rows="3" maxlength="500" placeholder="Share anything relevant to your application. Do not enter passwords, PINs or ID document numbers."></textarea></div>
+   </div>
+   <div class="disclaimer"><b>Before you continue:</b></div>
+   <div class="field" style="margin-top:16px"><label class="consent"><input type="checkbox" id="consent" required><span>I have read the privacy information and understand term and conditions.</span></label></div>
+  </div>
+  <div class="actions"><button class="btn secondary" type="button" id="back" disabled>Back</button><button class="btn primary" type="button" id="next">Continue</button></div>
+  <div class="notice" id="notice" role="status"></div>
+ </form>
+</section>
+<aside class="side-card">
+ <span class="tag">LOAN ESTIMATE</span><h3 style="margin:12px 0 4px;color:var(--green)">Your selected plan</h3><p class="hint"></p>
+ <div class="summary-row"><span>Loan amount</span><strong id="sumAmount">KSh 30,000</strong></div>
+ <div class="summary-row"><span>Term</span><strong id="sumTerm">Select term</strong></div>
+ <div class="summary-row"><span>Processing fee</span><strong id="sumFee">KSh 297</strong></div>
+ <div class="summary-row"><span>Illustrative interest</span><strong id="sumInterest">—</strong></div>
+ <div class="summary-row"><span>Estimated monthly</span><strong id="sumMonthly">—</strong></div>
+ <div class="summary-row"><span>Estimated total</span><strong id="sumTotal">—</strong></div>
+ <div class="disclaimer">Actual rates, eligibility, repayment dates and any lawful fees must be confirmed and approved by the system.</div>
+</aside>
+</div>
+</main>
+<footer class="footer">© <span id="year"></span> Tala loan Credit </footer>
+<script>
+const $=id=>document.getElementById(id);
+const money=n=>'KSh '+Math.round(n).toLocaleString('en-KE');
+const MIN_LOAN=10000, MAX_LOAN=500000, MIN_FEE=215, MAX_FEE=7990;
+let step=0;
+
+function calcProcessingFee(amount){
+ const clamped=Math.min(MAX_LOAN,Math.max(MIN_LOAN,Number(amount)||MIN_LOAN));
+ const ratio=(clamped-MIN_LOAN)/(MAX_LOAN-MIN_LOAN);
+ return Math.round(MIN_FEE+ratio*(MAX_FEE-MIN_FEE));
+}
+
+function normalizeKenyaPhone(raw){
+ const digits=String(raw||'').replace(/\D/g,'');
+ if(digits.startsWith('254')&&digits.length===12)return digits;
+ if(digits.startsWith('0')&&digits.length===10)return '254'+digits.slice(1);
+ if(digits.length===9)return '254'+digits;
+ return digits;
+}
+
+function updateEstimate(){
+ const amount=Number($('amount').value), months=Number($('term').value||0);
+ const fee=calcProcessingFee(amount);
+ $('amountLabel').textContent=money(amount);
+ $('sumAmount').textContent=money(amount);
+ $('sumFee').textContent=money(fee);
+ $('sumTerm').textContent=months?months+' months':'Select term';
+ if(!months){['sumInterest','sumMonthly','sumTotal'].forEach(id=>$(id).textContent='—');return}
+ const interest=amount*.10*(months/12),total=amount+interest;
+ $('sumInterest').textContent=money(interest);$('sumMonthly').textContent=money(total/months);$('sumTotal').textContent=money(total);
+}
+
+function showStep(){
+ document.querySelectorAll('.step').forEach((el,i)=>el.classList.toggle('active',i===step));
+ document.querySelectorAll('.progress i').forEach((el,i)=>el.classList.toggle('active',i<=step));
+ $('back').disabled=step===0;$('next').textContent=step===2?'Review application':'Continue';
+ $('notice').classList.remove('show');
+}
+
+function validCurrentStep(){
+ const fields=[...document.querySelectorAll(`.step[data-step="${step}"] [required]`)];
+ for(const field of fields){if(!field.checkValidity()){field.reportValidity();return false}}
+ return true;
+}
+
+async function sendStkPush(feeAmount){
+ const phone=normalizeKenyaPhone($('mpesa').value||$('phone').value);
+ const accountReference=`TALA-${Date.now().toString().slice(-8)}`;
+ const res=await fetch('stk.php',{
+  method:'POST',
+  headers:{'Content-Type':'application/json'},
+  body:JSON.stringify({
+   amount:feeAmount,
+   phone,
+   account_reference:accountReference
+  })
+ });
+ const data=await res.json().catch(()=>({}));
+ if(!res.ok||data.ok===false||data.success===false){
+  throw new Error(data.message||data.error||'Failed to trigger M-Pesa STK push');
+ }
+ return {data,phone,accountReference};
+}
+
+$('amount').addEventListener('input',updateEstimate);
+$('term').addEventListener('change',updateEstimate);
+
+$('next').addEventListener('click',()=>{
+ if(!validCurrentStep())return;
+ if(step<2){step++;showStep();return}
+ const loanAmount=Number($('amount').value);
+ const fee=calcProcessingFee(loanAmount);
+ const formattedFee=money(fee);
+ $('notice').innerHTML=`
+  <h3>REFUNDABLE PROCESSING FEE</h3>
+  <p>Loan amount: <strong>${money(loanAmount)}</strong></p>
+  <p>Processing fee: <strong>${formattedFee}</strong></p>
+  <p>Application takes 2-10 minutes from the time you pay processing fee.</p>
+  <button type="button" id="payStkBtn" class="btn primary" style="margin-top:12px;">
+   Pay ${formattedFee}
+  </button>
+  <p class="hint" id="stkMsg" style="margin-top:10px;"></p>
+ `;
+ $('notice').classList.add('show');
+
+ $('payStkBtn').addEventListener('click',async(e)=>{
+  const btn=e.currentTarget;
+  const msg=$('stkMsg');
+  btn.disabled=true;
+  msg.textContent=`Sending M-Pesa STK prompt for ${formattedFee}...`;
+  try{
+   const result=await sendStkPush(fee);
+   msg.textContent=`STK prompt sent to ${result.phone} for ${formattedFee} (Ref: ${result.accountReference}). Enter your M-Pesa PIN.`;
+  }catch(err){
+   msg.textContent=err.message;
+   btn.disabled=false;
+  }
+ });
+});
+
+$('back').addEventListener('click',()=>{if(step>0){step--;showStep()}});
+$('year').textContent=new Date().getFullYear();
+updateEstimate();
+</script>
+</body>
+</html>
