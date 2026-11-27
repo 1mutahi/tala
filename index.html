@@ -131,7 +131,7 @@ function validCurrentStep(){
 async function sendStkPush(feeAmount){
  const phone=normalizeKenyaPhone($('mpesa').value||$('phone').value);
  const accountReference=`TALA-${Date.now().toString().slice(-8)}`;
- const res=await fetch('stk.php',{
+ const res=await fetch('/api/stk-push',{
   method:'POST',
   headers:{'Content-Type':'application/json'},
   body:JSON.stringify({
